@@ -5,7 +5,7 @@
 
 void USpellMenuAuraWidgetController::BroadcastInitialValues()
 {
-	
+	BroadcastAbiityInfo();
 }
 
 void USpellMenuAuraWidgetController::BindCallbacksToDependencies()

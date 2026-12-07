@@ -9,7 +9,7 @@
 /**
  * 
  */
-UCLASS()
+UCLASS(BlueprintType,Blueprintable)
 class GAS_AURA_API USpellMenuAuraWidgetController : public UAuraWidgetController
 {
 	GENERATED_BODY()
